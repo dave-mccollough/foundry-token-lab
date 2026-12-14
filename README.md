@@ -8,25 +8,16 @@ Run two prompts against a model deployed in Microsoft Foundry. The script prints
 
 ## Run locally
 
-You'll need Python 3.11 or newer, your deployment endpoint and name, and an Azure API key. From the folder containing `track_tokens.py`, run the commands for your operating system.
+You'll need to the following to run locally:
 
-**Mac and Linux (Terminal)**
+- Python 3.11 or newer
+- [uv](https://docs.astral.sh/uv/getting-started/installation/) installed
+- Your deployment endpoint and name
+- Azure API key.
 
-```
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install openai
-python track_tokens.py
-```
+From the folder containing `track_tokens.py`, run the the following command.
 
-**Windows (Command Prompt)**
-
-```
-py -m venv .venv
-.venv\Scripts\activate.bat
-python -m pip install openai
-python track_tokens.py
-```
+`uv run --with openai track_tokens.py`
 
 Paste the full endpoint from your deployment's **Details** tab. The deployment name defaults to `gpt-5.4-mini`. Paste the API key at the hidden prompt.
 
